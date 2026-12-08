@@ -72,7 +72,7 @@ export default function Welcome() {
 
                         <div className="overflow-hidden rounded-2xl shadow-xl">
                             <img
-                                src="https://images.metmuseum.org/CRDImages/ep/original/DP-14936.jpg"
+                                src="https://images.metmuseum.org/CRDImages/dp/web-large/DP801186.jpg"
                                 alt="Classical artwork from The Metropolitan Museum of Art"
                                 className="h-[420px] w-full object-cover"
                             />
