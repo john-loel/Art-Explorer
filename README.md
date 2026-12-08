@@ -60,4 +60,4 @@ The Metropolitan Museum of Art Collection API:
 https://metmuseum.github.io/
 
 ## Developer
-Individual Project
+John Loel Butlig
